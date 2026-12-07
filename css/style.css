@@ -1,3 +1,6 @@
+/* feito por: Davi Oliver */
+
+
 * {
 	margin: 0;
 	padding: 0;
@@ -370,6 +373,9 @@
     font-family: 'Open Sans', sans-serif;
 }
 
+
+ /* feito por: Miguel Curcio */
+
 .check-escondido {
   display: none;
 }
@@ -400,6 +406,7 @@
   background-color: #961616;
 }
 
+/* feito por: Davi Oliver*/
 .iconechef {
     width: 110px;
     margin-bottom: -250px;
@@ -413,7 +420,7 @@
     width: 110px;
 }
 
-
+/* feito por: Miguel Curcio */
 .formulario-feedback {
   display: none;
   flex-direction: column;
@@ -552,6 +559,7 @@
   letter-spacing: 4px;
 }
 
+/* feito por: Davi Oliver*/
 .containercarrinho {
     display: flex;
     justify-content: flex-start;
