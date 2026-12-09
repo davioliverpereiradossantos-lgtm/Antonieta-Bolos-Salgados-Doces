@@ -1,6 +1,4 @@
-/* feito por: Davi Oliver */
-
-
+/*participação: miguel curcio*/
 * {
 	margin: 0;
 	padding: 0;
@@ -373,9 +371,6 @@
     font-family: 'Open Sans', sans-serif;
 }
 
-
- /* feito por: Miguel Curcio */
-
 .check-escondido {
   display: none;
 }
@@ -406,7 +401,6 @@
   background-color: #961616;
 }
 
-/* feito por: Davi Oliver*/
 .iconechef {
     width: 110px;
     margin-bottom: -250px;
@@ -420,7 +414,7 @@
     width: 110px;
 }
 
-/* feito por: Miguel Curcio */
+
 .formulario-feedback {
   display: none;
   flex-direction: column;
@@ -559,7 +553,6 @@
   letter-spacing: 4px;
 }
 
-/* feito por: Davi Oliver*/
 .containercarrinho {
     display: flex;
     justify-content: flex-start;
@@ -568,27 +561,64 @@
     padding: 33px;
 }
 
-.carrinhosalgados {
-    padding: 44px;
+
+.lista-pedidos {
+    width: 100%;
+    font-family: 'Open Sans', sans-serif;
+    padding: 0 17px;
 }
 
-.carrinhodoces {
-    padding: 44px;
+.produto-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #777777;
 }
 
-.carrinhobolos {
-    padding: 44px;
+.produto-carrinho img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
 }
+
+.descricao-pedido {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.descricao-pedido h2 {
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.descricao-pedido p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
 
 .rodape-carrinho {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
     border-top: 1px solid #BA1D1D;
     font-family: 'Open Sans', sans-serif;
 }
 
+.total-pedido {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: 10%;
+}
+
+.total-pedido h2 {
+    font-size: 21px;
+    font-weight: 900;
+}
 
 .btn-whatsapp {
     background-color: #36BD4A;
